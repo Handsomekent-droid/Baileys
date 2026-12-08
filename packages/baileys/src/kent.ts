@@ -2,7 +2,7 @@
 // Makes buttons easy for Traxs and any bot using Kent Baileys
 
 export const KENT_BRAND = 'Kent Baileys by Handsomekent-droid'
-export const KENT_VERSION = '7.1.1-kent.1'
+export const KENT_VERSION = '7.1.2-kent.1'
 
 export function kentButton(text: string, id: string) {
   return { buttonId: id, buttonText: { displayText: text }, type: 1 }
