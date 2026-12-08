@@ -1,20 +1,20 @@
 {
-  "name": "baileys",
+  "name": "@handsomekent-droid/baileys",
   "type": "module",
   "version": "7.1.1",
-  "description": "A WebSockets library for interacting with WhatsApp Web",
+  "description": "Kent Baileys - A WebSockets library for interacting with WhatsApp Web, with buttons and improved pairing",
   "keywords": [
     "whatsapp",
     "automation"
   ],
-  "homepage": "https://github.com/WhiskeySockets/Baileys/",
+  "homepage": "https://github.com/Handsomekent-droid/Baileys/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WhiskeySockets/Baileys.git",
+    "url": "git+https://github.com/Handsomekent-droid/Baileys.git",
     "directory": "packages/baileys"
   },
   "license": "MIT",
-  "author": "Rajeh Taher",
+  "author": "Handsomekent-droid",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
